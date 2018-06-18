@@ -1,1 +1,1 @@
-![](https://image.ibb.co/iSqq2y/wireframe_JS.png)
+![](https://image.ibb.co/f5JA2y/wireframe_JS.png)
